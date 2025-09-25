@@ -1,0 +1,154 @@
+/* --- Variables de Color para el Tema Claro (Crema y Mar) --- */
+:root {
+  --background-light: #fdfaf6;    /* Crema muy suave */
+  --card-background: #ffffff;       /* Blanco puro para las tarjetas */
+  --accent-color: #007bff;        /* Azul vibrante */
+  --button-color: #ff6f61;        /* Coral/Salmón para el botón */
+  --text-primary: #343a40;        /* Gris oscuro casi negro */
+  --text-secondary: #6c757d;      /* Gris medio para texto secundario */
+  --border-color: #e9ecef;        /* Gris claro para bordes */
+  --shadow-color: rgba(0, 0, 0, 0.08); /* Sombra más sutil */
+}
+
+/* --- Estilos Generales --- */
+body {
+  background-color: var(--background-light);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+#root {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  color: var(--text-primary);
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 2rem;
+}
+
+/* --- Contenedor Principal --- */
+.main-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+/* --- Tarjetas (Cards) --- */
+.card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 2rem;
+  min-width: 300px;
+  flex: 1;
+  box-shadow: 0 4px 8px var(--shadow-color); /* Sombra ligeramente más suave */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  /* Añadimos para el botón abajo */
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px var(--shadow-color);
+}
+
+
+
+.input-group {
+  text-align: left;
+  margin-bottom: 1.5rem; /* Espacio entre los grupos de input */
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  box-sizing: border-box;
+  background-color: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  color: var(--text-primary);
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15); /* Sombra de foco más suave */
+}
+
+/* --- Botón --- */
+button {
+  margin-top: auto; /* Esto empuja el botón al final del contenedor flex */
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: var(--button-color); /* Nuevo color de botón */
+  color: #ffffff;
+  border: 1px solid var(--button-color);
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e05e50; /* Un tono más oscuro al pasar el cursor */
+  border-color: #e05e50;
+}
+
+/* --- Tarjeta de Resultado --- */
+.result-card {
+  text-align: left;
+}
+
+.result-card h2 {
+  margin-top: 0;
+  color: var(--accent-color);
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+
+.result-card h3 {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+/* Busca este bloque en tu App.css y reemplázalo */
+
+/* Busca este bloque en tu App.css y reemplázalo */
+
+.result-sign-img {
+  display: block;
+  width: 120px;   /* Reducido de 150px */
+  height: 120px;  /* Reducido de 150px */
+  border: 3px solid var(--accent-color); /* Borde un poco más fino */
+  border-radius: 50%;
+  margin: 1rem auto; /* 'auto' para centrarlo horizontalmente */
+  object-fit: cover;
+  padding: 8px;   /* Espacio interior reducido proporcionalmente */
+  background-color: #fff;
+}
+
+.horoscope-text {
+  margin-top: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
